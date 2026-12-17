@@ -26,7 +26,8 @@ Je suis étudiant en **BUT Informatique à l’IUT d’Aix-Marseille**, sur le c
 - **[Kinema](https://github.com/Clement-Barre/kinema)** — application légère de fond d’écran vidéo pour Windows 11, développée en Rust. Le décodage vidéo est assuré par le GPU et le rendu par Direct3D 11. [Télécharger](https://github.com/Clement-Barre/kinema/releases/latest)
 - **[Travaux pratiques en Python](https://github.com/Clement-Barre/IntroPytyhon)** — notebooks Jupyter utilisés dans le cadre du cours *Python pour informaticiens* à l’IUT.
 
-## Focus sur AI Orchestrator
+<details>
+<summary><strong>Focus sur AI Orchestrator</strong></summary>
 
 Comment répartir plusieurs tâches sur un même projet tout en gardant la main sur ce qui entre dans le code ? J’ai développé **AI Orchestrator** autour de ces trois étapes. L’application Windows permet d’organiser le travail, de suivre son avancement et de valider les modifications avant leur intégration. Une application Android permet de suivre le projet à distance.
 
@@ -35,6 +36,8 @@ Comment répartir plusieurs tâches sur un même projet tout en gardant la main 
 </a>
 
 [**Dernière version**](https://github.com/Clement-Barre/ai-orchestrator-releases/releases/latest) · [Notes de version](https://github.com/Clement-Barre/ai-orchestrator-releases/releases)
+
+</details>
 
 ## Langages et compétences
 
