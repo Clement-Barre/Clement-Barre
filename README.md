@@ -6,6 +6,12 @@
 
 Je suis étudiant en **BUT Informatique à l’IUT d’Aix-Marseille**, sur le campus d’Aix-en-Provence. Je m’intéresse au développement logiciel, à l’algorithmique et à la conception d’interfaces web. Mes projets à l’IUT m’ont permis de travailler en équipe aussi bien sur la mise en ligne d’un site que sur la comparaison d’algorithmes en C++.
 
+## Ma formation
+
+| Formation | Établissement | Campus |
+| :--- | :--- | :--- |
+| **BUT Informatique · En cours** | IUT d’Aix-Marseille | Aix-en-Provence |
+
 ## Mes projets universitaires
 
 | Projet | Ce que nous avons réalisé | Liens |
@@ -13,6 +19,12 @@ Je suis étudiant en **BUT Informatique à l’IUT d’Aix-Marseille**, sur le c
 | **Zoo de Bouzel** | Conception d’un site de zoo, de la maquette Figma à l’intégration en HTML, CSS et JavaScript, puis publication sur GitHub Pages. | [Site en ligne](https://clement-barre.github.io/Projet-R1.02/) · [Code](https://github.com/Clement-Barre/Projet-R1.02) |
 | **SAÉ 1.01 · Capture the Flag** | Projet en C++ autour d’un jeu de capture du drapeau, réalisé à partir d’un besoin client. Le dépôt contient le code et la documentation. | [Code et documentation](https://github.com/Clement-Barre/Sae101) |
 | **SAÉ 1.02 · Simulation de tournois** | Implémentation et comparaison de trois formats en C++ : championnat toutes rondes, double élimination et système suisse. | [Code et rapport](https://github.com/Clement-Barre/Sae-1.02) |
+
+## Mes autres projets
+
+- **[AI Orchestrator](https://github.com/Clement-Barre/ai-orchestrator-releases)** — application Windows pour répartir les tâches d’un projet, suivre leur avancement et valider les modifications, avec un suivi à distance sur Android. [Dernière version](https://github.com/Clement-Barre/ai-orchestrator-releases/releases/latest)
+- **[Kinema](https://github.com/Clement-Barre/kinema)** — application légère de fond d’écran vidéo pour Windows 11, développée en Rust. Le décodage vidéo est assuré par le GPU et le rendu par Direct3D 11. [Télécharger](https://github.com/Clement-Barre/kinema/releases/latest)
+- **[Travaux pratiques en Python](https://github.com/Clement-Barre/IntroPytyhon)** — notebooks Jupyter utilisés dans le cadre du cours *Python pour informaticiens* à l’IUT.
 
 ## Focus sur AI Orchestrator
 
@@ -23,17 +35,6 @@ Comment répartir plusieurs tâches sur un même projet tout en gardant la main 
 </a>
 
 [**Dernière version**](https://github.com/Clement-Barre/ai-orchestrator-releases/releases/latest) · [Notes de version](https://github.com/Clement-Barre/ai-orchestrator-releases/releases)
-
-## Ma formation
-
-| Formation | Établissement | Campus |
-| :--- | :--- | :--- |
-| **BUT Informatique · En cours** | IUT d’Aix-Marseille | Aix-en-Provence |
-
-## Mes autres projets
-
-- **[Kinema](https://github.com/Clement-Barre/kinema)** — application légère de fond d’écran vidéo pour Windows 11, développée en Rust. Le décodage vidéo est assuré par le GPU et le rendu par Direct3D 11. [Télécharger](https://github.com/Clement-Barre/kinema/releases/latest)
-- **[Travaux pratiques en Python](https://github.com/Clement-Barre/IntroPytyhon)** — notebooks Jupyter utilisés dans le cadre du cours *Python pour informaticiens* à l’IUT.
 
 ## Langages et compétences
 
