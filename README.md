@@ -39,6 +39,17 @@ Comment répartir plusieurs tâches sur un même projet tout en gardant la main 
 
 </details>
 
+<details>
+<summary><strong>Focus sur Kinema</strong></summary>
+
+**Kinema** transforme une vidéo en fond d’écran animé sur **Windows 11**. On peut ajouter une vidéo ou un dossier à la galerie, puis choisir le fond d’écran depuis une miniature.
+
+L’application est écrite en **Rust**. Pour limiter l’utilisation du processeur, elle s’appuie sur le décodage vidéo matériel via **Media Foundation** et sur le rendu avec **Direct3D 11**.
+
+[**Télécharger la dernière version**](https://github.com/Clement-Barre/kinema/releases/latest) · [Code source et documentation](https://github.com/Clement-Barre/kinema)
+
+</details>
+
 ## Langages et compétences
 
 <p align="center">
