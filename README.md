@@ -32,6 +32,7 @@ Comment répartir plusieurs tâches sur un même projet tout en gardant la main 
 
 ## Mes autres projets
 
+- **[Kinema](https://github.com/Clement-Barre/kinema)** — application légère de fond d’écran vidéo pour Windows 11, développée en Rust. Le décodage vidéo est assuré par le GPU et le rendu par Direct3D 11. [Télécharger](https://github.com/Clement-Barre/kinema/releases/latest)
 - **[Travaux pratiques en Python](https://github.com/Clement-Barre/IntroPytyhon)** — notebooks Jupyter utilisés dans le cadre du cours *Python pour informaticiens* à l’IUT.
 
 ## Langages et compétences
