@@ -19,12 +19,12 @@ Je suis étudiant en **BUT Informatique à l’IUT d’Aix-Marseille**, sur le c
 | **Zoo de Bouzel** | Conception d’un site de zoo, de la maquette Figma à l’intégration en HTML, CSS et JavaScript, puis publication sur GitHub Pages. | [Site en ligne](https://clement-barre.github.io/Projet-R1.02/) · [Code](https://github.com/Clement-Barre/Projet-R1.02) |
 | **SAÉ 1.01 · Capture the Flag** | Projet en C++ autour d’un jeu de capture du drapeau, réalisé à partir d’un besoin client. Le dépôt contient le code et la documentation. | [Code et documentation](https://github.com/Clement-Barre/Sae101) |
 | **SAÉ 1.02 · Simulation de tournois** | Implémentation et comparaison de trois formats en C++ : championnat toutes rondes, double élimination et système suisse. | [Code et rapport](https://github.com/Clement-Barre/Sae-1.02) |
+| **Travaux pratiques en Python** | Exercices du cours *Python pour informaticiens*, réalisés dans des notebooks Jupyter. | [Voir les notebooks](https://github.com/Clement-Barre/IntroPytyhon) |
 
 ## Mes autres projets
 
 - **[AI Orchestrator](https://github.com/Clement-Barre/ai-orchestrator-releases)** — application Windows pour répartir les tâches d’un projet, suivre leur avancement et valider les modifications, avec un suivi à distance sur Android. [Dernière version](https://github.com/Clement-Barre/ai-orchestrator-releases/releases/latest)
 - **[Kinema](https://github.com/Clement-Barre/kinema)** — application légère de fond d’écran vidéo pour Windows 11, développée en Rust. Le décodage vidéo est assuré par le GPU et le rendu par Direct3D 11. [Télécharger](https://github.com/Clement-Barre/kinema/releases/latest)
-- **[Travaux pratiques en Python](https://github.com/Clement-Barre/IntroPytyhon)** — notebooks Jupyter utilisés dans le cadre du cours *Python pour informaticiens* à l’IUT.
 
 <details>
 <summary><strong>Focus sur AI Orchestrator</strong></summary>
